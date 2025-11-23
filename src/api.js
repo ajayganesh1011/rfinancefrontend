@@ -1,7 +1,8 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://rfinance-yglq.onrender.com", // backend URL
+  baseURL: "https://rfinance-yglq.onrender.com/api", // backend URL
+    // baseURL: "http://localhost:5000/api", // backend URL
 });
 
 // Attach JWT token automatically
